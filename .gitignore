@@ -1,0 +1,9 @@
+# Virtual environments. project/ and final_project/ were committed by mistake.
+project/
+final_project/
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
